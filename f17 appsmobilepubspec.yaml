@@ -1,0 +1,37 @@
+name: ai_companion_mobile
+description: Ultimate AI Companion Mobile App
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core
+  genz_ui:
+    path: ../../packages/genz-ui
+  
+  # Features
+  camera: ^0.10.0
+  sensors: ^0.9.0
+  geolocator: ^10.0.0
+  contacts_service: ^0.6.0
+  
+  # AI
+  ai_companion_core:
+    path: ../../packages/neuro-symbolic-core
+
+flutter:
+  assets:
+    - assets/
+    - packages/genz_ui/assets/
+  
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter-Regular.ttf
+        - asset: fonts/Inter-Bold.ttf
+          weight: 700
